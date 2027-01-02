@@ -1,0 +1,11 @@
+{
+  "package_name": "ch.heuscher.gentleconnect",
+  "version_code": 1602,
+  "version_name": "1.0.1602",
+  "url": "https://raw.githubusercontent.com/stephansdigitalerassistent/gentle-releases/fbab516e5da6df150a1df9b37fd55d1e9ecaf160/app.apk",
+  "sha256": "22f57d370f37889a2ef9fe4992e8d161686b49ad4beadd5d8819fee295490242",
+  "signer_sha256": "b86695cac3a72ad888f37328f6ef601ae20ae57825628ab2686ba8888babad0a",
+  "min_dpc_version_code": 1,
+  "built_from": "stephansdigitalerassistent/gentle-connection@f16fc69a37fa4f3290577f180dfdf476f33d7777",
+  "published_at": "2027-01-02T06:40:55Z"
+}
